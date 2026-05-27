@@ -191,7 +191,7 @@ The proposed framework bridges the gap between machine learning-based software d
 
 ## Author
 
-**Sanjana Priya Darshini**  
+**Kattamuri Sanjana Priya Darshini**  
 B.Tech Computer Science Engineering  
 Vignan’s Foundation for Science, Technology and Research
 
